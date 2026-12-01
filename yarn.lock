@@ -2,6 +2,132 @@
 # yarn lockfile v1
 
 
+"@algolia/abtesting@1.31.1":
+  version "1.31.1"
+  resolved "https://registry.yarnpkg.com/@algolia/abtesting/-/abtesting-1.31.1.tgz#dd6e1d2868b602a3b3b7572c037837f6fbba9a41"
+  integrity sha512-aEAfP/GFquKKzWjQf7k7YDwEdk1vfgZ0IZZAASYa0X8AYm65yKuRy3TsdfXjqaEu5jj+sjyzJpwx7CFD/eBgvg==
+  dependencies:
+    "@algolia/client-common" "5.65.1"
+    "@algolia/requester-browser-xhr" "5.65.1"
+    "@algolia/requester-fetch" "5.65.1"
+    "@algolia/requester-node-http" "5.65.1"
+
+"@algolia/client-abtesting@5.65.1":
+  version "5.65.1"
+  resolved "https://registry.yarnpkg.com/@algolia/client-abtesting/-/client-abtesting-5.65.1.tgz#74148bb15b93d8088650bc0adfc2710a328d7a90"
+  integrity sha512-fGzKe+Z9sbS8TvlyLCHiZH+UPU0K/udlycflZtuYDkrClPIIz2uxXNJeeiWq8EtFONoQctlDhaxTQJ8EZWuTAg==
+  dependencies:
+    "@algolia/client-common" "5.65.1"
+    "@algolia/requester-browser-xhr" "5.65.1"
+    "@algolia/requester-fetch" "5.65.1"
+    "@algolia/requester-node-http" "5.65.1"
+
+"@algolia/client-analytics@5.65.1":
+  version "5.65.1"
+  resolved "https://registry.yarnpkg.com/@algolia/client-analytics/-/client-analytics-5.65.1.tgz#4ac2d19e5b768d213a609551fd751e1b7ed5e233"
+  integrity sha512-0/exopDS2d9QMxm6PmXFUPed3M8Bz4+27Q3XhTPfse8uX0+WCA2NsqZrDQlQ4X1YXU3mlzhAl64gr78PfWy7dQ==
+  dependencies:
+    "@algolia/client-common" "5.65.1"
+    "@algolia/requester-browser-xhr" "5.65.1"
+    "@algolia/requester-fetch" "5.65.1"
+    "@algolia/requester-node-http" "5.65.1"
+
+"@algolia/client-common@5.65.1":
+  version "5.65.1"
+  resolved "https://registry.yarnpkg.com/@algolia/client-common/-/client-common-5.65.1.tgz#83aede284ef7629753384a768504b71804b8b7ac"
+  integrity sha512-durFJaNT6oMWGWI46v6hWVPVG8b5qRoKfrgX+FbQ091hMsbV4KKqyQ44lYyiYuJd6dRVIrg8EaGI8pGmwpXGiw==
+
+"@algolia/client-insights@5.65.1":
+  version "5.65.1"
+  resolved "https://registry.yarnpkg.com/@algolia/client-insights/-/client-insights-5.65.1.tgz#911959d01187f9e2afa90e6f0f71a37483c66a37"
+  integrity sha512-nCfEyuoomum0Q/UnmuBP6I6aoEpIaVQREkjbDsBblrNoh8jjASQAW+JYoE/eETxFxLWQnOs8KWcEECz9a/L2Aw==
+  dependencies:
+    "@algolia/client-common" "5.65.1"
+    "@algolia/requester-browser-xhr" "5.65.1"
+    "@algolia/requester-fetch" "5.65.1"
+    "@algolia/requester-node-http" "5.65.1"
+
+"@algolia/client-personalization@5.65.1":
+  version "5.65.1"
+  resolved "https://registry.yarnpkg.com/@algolia/client-personalization/-/client-personalization-5.65.1.tgz#ea50b90f6c1561f933d1ff622d191bc124a8e2fb"
+  integrity sha512-gxXMmORTcrhnL8f+30jHkPM5tCwM/QFUtH9cy3ZBB2yQBRjAmw2WPYfQQu0cFOwc1RW/WXBwngvK/Lur09wRxw==
+  dependencies:
+    "@algolia/client-common" "5.65.1"
+    "@algolia/requester-browser-xhr" "5.65.1"
+    "@algolia/requester-fetch" "5.65.1"
+    "@algolia/requester-node-http" "5.65.1"
+
+"@algolia/client-query-suggestions@5.65.1":
+  version "5.65.1"
+  resolved "https://registry.yarnpkg.com/@algolia/client-query-suggestions/-/client-query-suggestions-5.65.1.tgz#e47e71eabfae4f3d3e35e3a4afcd074e48a5abe8"
+  integrity sha512-GogHLxI3U7Xj1zxdxJSO30rPbBsmws9uEIHDHotLtU3Pevl0lyhpcmR3N5BQXJ4Szq96x5wt3s+JpUV2ji1qRw==
+  dependencies:
+    "@algolia/client-common" "5.65.1"
+    "@algolia/requester-browser-xhr" "5.65.1"
+    "@algolia/requester-fetch" "5.65.1"
+    "@algolia/requester-node-http" "5.65.1"
+
+"@algolia/client-search@5.65.1":
+  version "5.65.1"
+  resolved "https://registry.yarnpkg.com/@algolia/client-search/-/client-search-5.65.1.tgz#f73dcecb88ee1986b35628cb743d56b9904fa450"
+  integrity sha512-PKStM5q0n0T6LGXphVc5EcCvS9O0NzCG7MNsOXXbyYELoL/O5r8uJMkCFIZTnaoD9GRzxVe0RmUuhYiOzAk0Og==
+  dependencies:
+    "@algolia/client-common" "5.65.1"
+    "@algolia/requester-browser-xhr" "5.65.1"
+    "@algolia/requester-fetch" "5.65.1"
+    "@algolia/requester-node-http" "5.65.1"
+
+"@algolia/ingestion@1.65.1":
+  version "1.65.1"
+  resolved "https://registry.yarnpkg.com/@algolia/ingestion/-/ingestion-1.65.1.tgz#1194874fc73813db936c7ab71098df5c8dc8a9ae"
+  integrity sha512-RsxIXOg+Ksoruwyv0jrrdAyHc/BKqBHQ31Dy/59o679h21upP3W4lyfUTSe6yJScpxLx2xnl9UMpZ62xDkQAjg==
+  dependencies:
+    "@algolia/client-common" "5.65.1"
+    "@algolia/requester-browser-xhr" "5.65.1"
+    "@algolia/requester-fetch" "5.65.1"
+    "@algolia/requester-node-http" "5.65.1"
+
+"@algolia/monitoring@1.65.1":
+  version "1.65.1"
+  resolved "https://registry.yarnpkg.com/@algolia/monitoring/-/monitoring-1.65.1.tgz#69bf61d56b20a86e31f554875a163fc4327ff946"
+  integrity sha512-e4ejiqcaemXVJ9Mgp8jIi7GlpUWUhsHfA90svBHog02LLsKTdnPJl0ovMtAEY8soP2zb0Lo7dBFSoTVOYFQy9g==
+  dependencies:
+    "@algolia/client-common" "5.65.1"
+    "@algolia/requester-browser-xhr" "5.65.1"
+    "@algolia/requester-fetch" "5.65.1"
+    "@algolia/requester-node-http" "5.65.1"
+
+"@algolia/recommend@5.65.1":
+  version "5.65.1"
+  resolved "https://registry.yarnpkg.com/@algolia/recommend/-/recommend-5.65.1.tgz#bbab895bb2503e2e91eef80e93618395c57d8d70"
+  integrity sha512-QFolGXemnnrkgChyKSAoedM5B/sMYTMNN7+mJMb4+JMQq8C9WIic/iTqjS+JJhYEdr+zi9lUvYVm3lZIPx4ulw==
+  dependencies:
+    "@algolia/client-common" "5.65.1"
+    "@algolia/requester-browser-xhr" "5.65.1"
+    "@algolia/requester-fetch" "5.65.1"
+    "@algolia/requester-node-http" "5.65.1"
+
+"@algolia/requester-browser-xhr@5.65.1":
+  version "5.65.1"
+  resolved "https://registry.yarnpkg.com/@algolia/requester-browser-xhr/-/requester-browser-xhr-5.65.1.tgz#c6aecfebe05fd8d23083ee8100055989f5169a96"
+  integrity sha512-5tc0T71eJyZ2h+PLy5h9YkG42D0piH463OrWXd4cASuM/V/qTRtHZ+6YOFqpVS3O+BlW1ng/oTGseYTjvgI8iQ==
+  dependencies:
+    "@algolia/client-common" "5.65.1"
+
+"@algolia/requester-fetch@5.65.1":
+  version "5.65.1"
+  resolved "https://registry.yarnpkg.com/@algolia/requester-fetch/-/requester-fetch-5.65.1.tgz#597fe66976097d09c4462a6fbfb0212eca1c2b2b"
+  integrity sha512-NFH3JpT2B4kgL283oxJShhkbtlHaZRiV/7PVnlmJVocPHLEEBjllJGGBjGZXCF8AmasGTmTpGGdo7Z/J3c1nCQ==
+  dependencies:
+    "@algolia/client-common" "5.65.1"
+
+"@algolia/requester-node-http@5.65.1":
+  version "5.65.1"
+  resolved "https://registry.yarnpkg.com/@algolia/requester-node-http/-/requester-node-http-5.65.1.tgz#35539b4e70c68a3bdc26e2f57e7c5162ea93c993"
+  integrity sha512-B99OIGaCbvxRkr/fyadzXh/zsvqP/vulFeth/CemE4pRiigck/nS6IM7tnFBun0Y8JGjXhNFKFLMFEhJFc9iog==
+  dependencies:
+    "@algolia/client-common" "5.65.1"
+
 "@babel/eslint-parser@7.29.9":
   version "7.29.9"
   resolved "https://registry.yarnpkg.com/@babel/eslint-parser/-/eslint-parser-7.29.9.tgz#48005ed01026fd31875257d504d7186ccb591484"
@@ -329,26 +455,25 @@ algoliasearch-helper@^2.26.0:
     lodash "^4.17.5"
     qs "^6.5.1"
 
-algoliasearch@3.35.1:
-  version "3.35.1"
-  resolved "https://registry.yarnpkg.com/algoliasearch/-/algoliasearch-3.35.1.tgz#297d15f534a3507cab2f5dfb996019cac7568f0c"
-  integrity sha512-K4yKVhaHkXfJ/xcUnil04xiSrB8B8yHZoFEhWNpXg23eiCnqvTZw1tn/SqvdsANlYHLJlKl0qi3I/Q2Sqo7LwQ==
+algoliasearch@5.65.1:
+  version "5.65.1"
+  resolved "https://registry.yarnpkg.com/algoliasearch/-/algoliasearch-5.65.1.tgz#e28668cf5bfd16ee7ea3b3f95af947d41e4f6268"
+  integrity sha512-2D0deW89wLYQE6nLosj/l9wgbda1ekFJKhy/PRmbwhD7lr6DQwJHLZiBjZQ6zsh/nzR2J0l3q2Bch7zFpHCeDg==
   dependencies:
-    agentkeepalive "^2.2.0"
-    debug "^2.6.9"
-    envify "^4.0.0"
-    es6-promise "^4.1.0"
-    events "^1.1.0"
-    foreach "^2.0.5"
-    global "^4.3.2"
-    inherits "^2.0.1"
-    isarray "^2.0.1"
-    load-script "^1.0.0"
-    object-keys "^1.0.11"
-    querystring-es3 "^0.2.1"
-    reduce "^1.0.1"
-    semver "^5.1.0"
-    tunnel-agent "^0.6.0"
+    "@algolia/abtesting" "1.31.1"
+    "@algolia/client-abtesting" "5.65.1"
+    "@algolia/client-analytics" "5.65.1"
+    "@algolia/client-common" "5.65.1"
+    "@algolia/client-insights" "5.65.1"
+    "@algolia/client-personalization" "5.65.1"
+    "@algolia/client-query-suggestions" "5.65.1"
+    "@algolia/client-search" "5.65.1"
+    "@algolia/ingestion" "1.65.1"
+    "@algolia/monitoring" "1.65.1"
+    "@algolia/recommend" "5.65.1"
+    "@algolia/requester-browser-xhr" "5.65.1"
+    "@algolia/requester-fetch" "5.65.1"
+    "@algolia/requester-node-http" "5.65.1"
 
 algoliasearch@^3.27.0:
   version "3.34.0"
